@@ -28,7 +28,7 @@ A live system for invoices, payments and debts of ~55 suppliers of two grocery s
 - **AI + MCP:** Claude works with the database through MCP; own read-only MCP server in Python (FastMCP, Google OAuth, e-mail whitelist) for the store owner.
 - **Safety:** least-privilege roles (read/write without DELETE, read-only for viewing), secrets only in `.env`, change log for every edit, daily `pg_dump` backups with a monthly restore test, acceptance tests in SQL, `main` branch protected (pull requests only).
 
-*The production repository is private (real suppliers and amounts). An anonymized public copy is in preparation.*
+👉 **[settlements-db-public](https://github.com/serhiyonischenko/settlements-db-public)** — anonymized public copy with demo data, schema, tests and a runnable demo. *(The production repository is private: real suppliers and amounts.)*
 
 ## 📊 Course projects
 | Project | Tools | What it shows |
