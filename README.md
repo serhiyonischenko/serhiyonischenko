@@ -13,8 +13,15 @@ I have 14 years of experience running a retail and manufacturing business. I bui
 - **Python:** basics, Pandas, NumPy *(currently learning)*
 - **Other:** Git/GitHub, 1C
 
-## 🚀 Featured: AI-driven Supplier Settlements *(real project)*
-A live system for invoices, payments and debts of ~55 suppliers. Claude is connected to PostgreSQL through MCP and enters invoices from photos. SQL logic calculates payment terms and debts and generates bank (Privat24) and 1C files. Access for the business owner goes through my own read-only MCP server in Python.
+## 🚀 Featured: AI-driven accounting automation *(real project)*
+A live system for invoices, payments and debts of ~55 suppliers. Claude is connected to PostgreSQL through MCP. It enters ~250 supplier invoices a week from photos and turns cash register sales into tax invoices for M.E.Doc. SQL logic calculates payment terms and debts and generates bank (Privat24) and 1C files.
+
+**Results:**
+- one staff position made unnecessary;
+- supplier settlements take **3 hours less per day**;
+- tax invoice work takes **6 days less per month**;
+- errors that used to go unnoticed are now caught: wrong VAT rates, units and product codes (UKTZED); product names and the database are cleaner.
+
 👉 [settlements-db (anonymized demo)](https://github.com/serhiyonischenko/settlements-db-public)
 
 ## 📊 Course projects
@@ -28,7 +35,10 @@ A live system for invoices, payments and debts of ~55 suppliers. Claude is conne
 ## 🎓 Education
 - Data Analyst, GoIT (2026)
 - Accounting & VAT course, Genius.Space (2026)
-- MSc, Aircraft Engine Manufacturing Technology, Kharkiv National Aerospace University (2012)
+- Master's degree, Aircraft Engine Manufacturing Technology, Kharkiv National Aerospace University (2012)
+
+## 🌐 Languages
+Ukrainian (native) · Russian (fluent) · English (Intermediate)
 
 ## 📫 Contact
-[LinkedIn](LINKEDIN_URL) · serhiyonischenko@gmail.com · [Tableau Public](TABLEAU_URL)   
+serhiyonischenko@gmail.com
