@@ -14,7 +14,7 @@ I have 14 years of experience running a retail and manufacturing business. I bui
 - **Other:** Git/GitHub, 1C
 
 ## 🚀 Featured: AI-driven accounting automation *(real project)*
-A live system for invoices, payments and debts of ~55 suppliers. Claude is connected to PostgreSQL through MCP. It enters ~250 supplier invoices a week from photos and turns cash register sales into tax invoices for M.E.Doc. SQL logic calculates payment terms and debts and generates bank (Privat24) and 1C files.
+A live system for invoices, payments and debts of ~55 suppliers of two grocery stores. Claude is connected to PostgreSQL through MCP. It enters ~250 supplier invoices a week from photos and turns cash register sales into tax invoices for M.E.Doc. SQL logic calculates payment terms and debts and generates bank (Privat24) and 1C files.
 
 **Results:**
 - one staff position made unnecessary;
@@ -22,7 +22,13 @@ A live system for invoices, payments and debts of ~55 suppliers. Claude is conne
 - tax invoice work takes **6 days less per month**;
 - errors that used to go unnoticed are now caught: wrong VAT rates, units and product codes (UKTZED); product names and the database are cleaner.
 
-👉 [settlements-db (anonymized demo)](https://github.com/serhiyonischenko/settlements-db-public)
+**How it is built:**
+- **Database:** PostgreSQL 18, 12 schema migrations, 29 seed scripts; business logic in SQL views and PL/pgSQL functions (payment terms, FIFO allocation of payments, returns offset, payment audit before every payment run).
+- **Rules in the database:** working rules for the AI live in a `rules` table, so behaviour changes without code changes; rules are switched off, never deleted.
+- **AI + MCP:** Claude works with the database through MCP; own read-only MCP server in Python (FastMCP, Google OAuth, e-mail whitelist) for the store owner.
+- **Safety:** least-privilege roles (read/write without DELETE, read-only for viewing), secrets only in `.env`, change log for every edit, daily `pg_dump` backups with a monthly restore test, acceptance tests in SQL, `main` branch protected (pull requests only).
+
+*The production repository is private (real suppliers and amounts). An anonymized public copy is in preparation.*
 
 ## 📊 Course projects
 | Project | Tools | What it shows |
