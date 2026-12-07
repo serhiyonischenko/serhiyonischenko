@@ -31,12 +31,7 @@ A live system for invoices, payments and debts of ~55 suppliers of two grocery s
 👉 **[settlements-db-public](https://github.com/serhiyonischenko/settlements-db-public)** — anonymized public copy with demo data, schema, tests and a runnable demo. *(The production repository is private: real suppliers and amounts.)*
 
 ## 📊 Course projects
-| Project | Tools | What it shows |
-|---|---|---|
-| [Retention Cohort Analysis](https://github.com/serhiyonischenko/retention-cohort-analysis) | PostgreSQL, Google Sheets | Promo vs organic user retention, data cleaning, business recommendations |
-| [E-commerce Sales Dashboard](https://github.com/serhiyonischenko/ecommerce-sales-dashboard) | SQL, Looker Studio | 9-table SQL join, KPIs, cross-filtered dashboard |
-| [School Performance Report](https://github.com/serhiyonischenko/school-performance-powerbi) | Power BI, DAX | Star schema, 14 DAX measures, drill-through, forecast |
-| [Tableau Dashboards](https://github.com/serhiyonischenko/tableau-dashboards) | Tableau | SaaS revenue, game analytics, MRR cohorts with LOD |
+Retention cohort analysis (PostgreSQL, Google Sheets), an e-commerce dashboard (Looker Studio), a school performance report (Power BI, DAX) and SaaS / game analytics dashboards (Tableau). *Repositories with SQL, screenshots and dashboards are being published.*
 
 ## 🎓 Education
 - Data Analyst, GoIT (2026)
