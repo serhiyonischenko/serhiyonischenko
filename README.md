@@ -1,4 +1,4 @@
-# Hi, I'm Serhiy Onyshchenko 👋
+# Hi, I'm Serhiy Onischenko 👋
 
 **Junior Data Analyst · AI & automation** · Odesa region, Ukraine
 
