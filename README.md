@@ -34,8 +34,9 @@ A live system for invoices, payments and debts of ~55 suppliers of two grocery s
 | Project | Tools | What it shows |
 |---|---|---|
 | [Retention Cohort Analysis](https://github.com/serhiyonischenko/retention-cohort-analysis) | PostgreSQL, Google Sheets | Promo vs organic user retention, data cleaning, business recommendations |
+| [E-commerce Sales Dashboard](https://github.com/serhiyonischenko/ecommerce-sales-dashboard) | SQL, Looker Studio | Online + offline sales in one custom query, KPIs, cross-filtered revenue dashboard |
 
-*More repositories (Looker Studio, Power BI, Tableau dashboards) are being published.*
+*More repositories (Power BI, Tableau dashboards) are being published.*
 
 ## 🎓 Education
 - Data Analyst, GoIT (2026)
