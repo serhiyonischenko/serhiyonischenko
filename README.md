@@ -23,7 +23,7 @@ A live system for invoices, payments and debts of ~55 suppliers of two grocery s
 - errors that used to go unnoticed are now caught: wrong VAT rates, units and product codes (UKTZED); product names and the database are cleaner.
 
 **How it is built:**
-- **Database:** PostgreSQL 18, 12 schema migrations, 29 seed scripts; business logic in SQL views and PL/pgSQL functions (payment terms, FIFO allocation of payments, returns offset, payment audit before every payment run).
+- **Database:** PostgreSQL 18, 13 schema migrations, 31 rule seed scripts; business logic in SQL views and PL/pgSQL functions (payment terms, FIFO allocation of payments, returns offset, payment audit before every payment run).
 - **Rules in the database:** working rules for the AI live in a `rules` table, so behaviour changes without code changes; rules are switched off, never deleted.
 - **AI + MCP:** Claude works with the database through MCP; own read-only MCP server in Python (FastMCP, Google OAuth, e-mail whitelist) for the store owner.
 - **Safety:** least-privilege roles (read/write without DELETE, read-only for viewing), secrets only in `.env`, change log for every edit, daily `pg_dump` backups with a monthly restore test, acceptance tests in SQL, `main` branch protected (pull requests only).
