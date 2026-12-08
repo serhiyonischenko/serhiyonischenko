@@ -36,8 +36,9 @@ A live system for invoices, payments and debts of ~55 suppliers of two grocery s
 |---|---|---|
 | [Retention Cohort Analysis](https://github.com/serhiyonischenko/retention-cohort-analysis) | PostgreSQL, Google Sheets | Promo vs organic user retention, data cleaning, business recommendations |
 | [E-commerce Sales Dashboard](https://github.com/serhiyonischenko/ecommerce-sales-dashboard) | SQL, Looker Studio | Online + offline sales in one custom query, KPIs, cross-filtered revenue dashboard |
+| [School Performance Report](https://github.com/serhiyonischenko/school-performance-powerbi) | Power BI, Power Query, DAX | Star schema, 14 custom + 2 quick DAX measures, drill-through, tooltip page, YTD and MoM analysis, 5-page report |
 
-*More repositories (Power BI, Tableau dashboards) are being published.*
+*More repositories (Tableau dashboards) are being published.*
 
 ## 🎓 Education
 - Data Analyst, GoIT (2026)
