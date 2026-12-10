@@ -2,7 +2,7 @@
 
 **Junior Data Analyst · AI & automation** · Odesa region, Ukraine
 
-I have 14 years of experience running a retail and manufacturing business. I built the accounting, reporting and automation for it myself, so I'm used to working with real data. Today I automate this work with **PostgreSQL + AI agents (Claude, MCP)**: the AI reads supplier invoices from photos, writes them to the database, checks them, and prepares payments and reports.
+I have 13 years of experience running a retail and manufacturing business. I built the accounting, reporting and automation for it myself, so I'm used to working with real data. Today I automate this work with **PostgreSQL + AI agents (Claude, MCP)**: the AI reads supplier invoices from photos, writes them to the database, checks them, and prepares payments and reports.
 
 ## 🛠 Tech stack
 - **AI & automation:** Claude, MCP (Model Context Protocol), AI agents for business processes
@@ -46,7 +46,7 @@ A live system for invoices, payments and debts of ~55 suppliers of two grocery s
 - Master's degree, Aircraft Engine Manufacturing Technology, Kharkiv National Aerospace University (2012)
 
 ## 🌐 Languages
-Ukrainian (native) · Russian (fluent) · English (Intermediate)
+Ukrainian (native) · Russian (fluent) · English (Pre-Intermediate)
 
 ## 📫 Contact
-serhiyonischenko@gmail.com
+serhiyonischenko@gmail.com · [LinkedIn](https://www.linkedin.com/in/serhiy-onischenko-67638576)
