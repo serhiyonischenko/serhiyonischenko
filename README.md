@@ -37,8 +37,8 @@ A live system for invoices, payments and debts of ~55 suppliers of two grocery s
 | [Retention Cohort Analysis](https://github.com/serhiyonischenko/retention-cohort-analysis) | PostgreSQL, Google Sheets | Promo vs organic user retention, data cleaning, business recommendations |
 | [E-commerce Sales Dashboard](https://github.com/serhiyonischenko/ecommerce-sales-dashboard) | SQL, Looker Studio | Online + offline sales in one custom query, KPIs, cross-filtered revenue dashboard |
 | [School Performance Report](https://github.com/serhiyonischenko/school-performance-powerbi) | Power BI, Power Query, DAX | Star schema, 14 custom + 2 quick DAX measures, drill-through, tooltip page, YTD and MoM analysis, 5-page report |
-
-*More repositories (Tableau dashboards) are being published.*
+| [SaaS and Mobile Game Analytics](https://public.tableau.com/app/profile/.76438679/viz/HW14_17964124736500/Dashboard3) | Tableau Public | 4 dashboards: revenue by location and product, ARPPU and paid users (dual-axis), game activity heatmap, cohort table and New MRR (LOD FIXED, LOOKUP) |
+| Onboarding Funnel, Engagement & Retention | Amplitude | Funnel by platform (iOS vs Android), daily conversion and time to convert, events per user, Day 0–30 retention, 2 dashboards |
 
 ## 🎓 Education
 - Data Analyst, GoIT (2026)
@@ -49,4 +49,4 @@ A live system for invoices, payments and debts of ~55 suppliers of two grocery s
 Ukrainian (native) · Russian (fluent) · English (Pre-Intermediate)
 
 ## 📫 Contact
-serhiyonischenko@gmail.com · [LinkedIn](https://www.linkedin.com/in/serhiy-onischenko-67638576)
+serhiyonischenko@gmail.com · [LinkedIn](https://www.linkedin.com/in/serhiy-onischenko-67638576) · [Tableau Public](https://public.tableau.com/app/profile/.76438679/viz/HW14_17964124736500/Dashboard3)
